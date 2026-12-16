@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:22:17.633Z",
+  "generated_at": "2026-12-16T14:40:18.710Z",
   "api": "https://hermes.swap.io",
   "challenge": {
     "x402Version": 1,
@@ -28,10 +28,10 @@
       "method": "GET",
       "url": "https://hermes.swap.io/v1/info",
       "status": 200,
-      "ms": 971,
+      "ms": 964,
       "headers": {
         "content-type": "application/json",
-        "cf-ray": "a6aa900dc823f370-MSP"
+        "cf-ray": "a6ae713e19342864-DFW"
       },
       "body": {
         "description": "Paid swap API for users and AI agents, monetized per request via x402. Proxies the routhex routing engine.",
@@ -276,7 +276,7 @@
               {
                 "scheme": "exact",
                 "network": "solana",
-                "maxAmountRequired": "4334",
+                "maxAmountRequired": "4315",
                 "resource": "https://hermes.swap.io/v1/orders/limit/create",
                 "description": "Paid swap API (routhex): quote and build unsigned transactions; caller signs and broadcasts",
                 "mimeType": "application/json",
@@ -290,47 +290,8 @@
               {
                 "scheme": "exact",
                 "network": "base",
-                "maxAmountRequired": "4334",
+                "maxAmountRequired": "4315",
                 "resource": "https://hermes.swap.io/v1/orders/limit/create",
-                "description": "Paid swap API (routhex): quote and build unsigned transactions; caller signs and broadcasts",
-                "mimeType": "application/json",
-                "payTo": "0xC22f661733B85C1349F7C83EE0B2BCF3234603dE",
-                "maxTimeoutSeconds": 60,
-                "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-                "extra": {
-                  "name": "USD Coin",
-                  "version": "2"
-                }
-              }
-            ],
-            "asset": "USDC",
-            "basePrice": "4334",
-            "method": "POST",
-            "operation": "order-limit-create",
-            "path": "/v1/orders/limit/create",
-            "payment": "x402"
-          },
-          {
-            "accepts": [
-              {
-                "scheme": "exact",
-                "network": "solana",
-                "maxAmountRequired": "4315",
-                "resource": "https://hermes.swap.io/v1/orders/dca/create",
-                "description": "Paid swap API (routhex): quote and build unsigned transactions; caller signs and broadcasts",
-                "mimeType": "application/json",
-                "payTo": "BPz2u6eoWLervxEqfpsMCVmKk7h6fEVsd7L5rvEibMfD",
-                "maxTimeoutSeconds": 60,
-                "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-                "extra": {
-                  "feePayer": "2wKupLR9q6wXYppw8Gr2NvWxKBUqm4PPJKkQfoxHDBg4"
-                }
-              },
-              {
-                "scheme": "exact",
-                "network": "base",
-                "maxAmountRequired": "4315",
-                "resource": "https://hermes.swap.io/v1/orders/dca/create",
                 "description": "Paid swap API (routhex): quote and build unsigned transactions; caller signs and broadcasts",
                 "mimeType": "application/json",
                 "payTo": "0xC22f661733B85C1349F7C83EE0B2BCF3234603dE",
@@ -344,6 +305,45 @@
             ],
             "asset": "USDC",
             "basePrice": "4315",
+            "method": "POST",
+            "operation": "order-limit-create",
+            "path": "/v1/orders/limit/create",
+            "payment": "x402"
+          },
+          {
+            "accepts": [
+              {
+                "scheme": "exact",
+                "network": "solana",
+                "maxAmountRequired": "4296",
+                "resource": "https://hermes.swap.io/v1/orders/dca/create",
+                "description": "Paid swap API (routhex): quote and build unsigned transactions; caller signs and broadcasts",
+                "mimeType": "application/json",
+                "payTo": "BPz2u6eoWLervxEqfpsMCVmKk7h6fEVsd7L5rvEibMfD",
+                "maxTimeoutSeconds": 60,
+                "asset": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                "extra": {
+                  "feePayer": "2wKupLR9q6wXYppw8Gr2NvWxKBUqm4PPJKkQfoxHDBg4"
+                }
+              },
+              {
+                "scheme": "exact",
+                "network": "base",
+                "maxAmountRequired": "4296",
+                "resource": "https://hermes.swap.io/v1/orders/dca/create",
+                "description": "Paid swap API (routhex): quote and build unsigned transactions; caller signs and broadcasts",
+                "mimeType": "application/json",
+                "payTo": "0xC22f661733B85C1349F7C83EE0B2BCF3234603dE",
+                "maxTimeoutSeconds": 60,
+                "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+                "extra": {
+                  "name": "USD Coin",
+                  "version": "2"
+                }
+              }
+            ],
+            "asset": "USDC",
+            "basePrice": "4296",
             "method": "POST",
             "operation": "order-dca-create",
             "path": "/v1/orders/dca/create",
@@ -480,10 +480,10 @@
       "method": "POST",
       "url": "https://hermes.swap.io/v1/swap/quote",
       "status": 402,
-      "ms": 177,
+      "ms": 159,
       "headers": {
         "content-type": "application/json",
-        "cf-ray": "a6aa90132d10f370-MSP"
+        "cf-ray": "a6ae7143f90f2864-DFW"
       },
       "body": {
         "x402Version": 1,
